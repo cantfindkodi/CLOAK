@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Kido — Designer & Developer crafting thoughtful digital experiences." />
+  <title>Kido — Designer & Developer</title>
+
+  <!-- Google Fonts: Inter + Playfair Display -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,700;1,400&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- ─── Navigation ─────────────────────────────────────────────── -->
+  <header class="site-header" role="banner">
+    <nav class="nav container" aria-label="Primary navigation">
+      <a href="#" class="nav__logo" aria-label="Kido — home">Kido.</a>
+      <button class="nav__toggle" aria-label="Toggle menu" aria-expanded="false" aria-controls="nav-links">
+        <span></span><span></span>
+      </button>
+      <ul class="nav__links" id="nav-links" role="list">
+        <li><a href="#about">About</a></li>
+        <li><a href="#work">Work</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#contact" class="nav__cta">Let's talk</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- ─── Hero ───────────────────────────────────────────────────── -->
+    <section class="hero" id="hero" aria-labelledby="hero-heading">
+      <div class="container hero__inner">
+        <div class="hero__eyebrow reveal">
+          <span class="dot" aria-hidden="true"></span>
+          Available for new projects
+        </div>
+
+        <h1 class="hero__name reveal" id="hero-heading">
+          <span class="hero__name-line">Hi, I'm</span>
+          <em class="hero__name-accent">Kido.</em>
+        </h1>
+
+        <p class="hero__tagline reveal">
+          I design and build digital products that feel<br class="br-desktop" />
+          as good as they look — from first sketch to shipped code.
+        </p>
+
+        <div class="hero__actions reveal">
+          <a href="#work" class="btn btn--primary">See my work</a>
+          <a href="#contact" class="btn btn--ghost">Get in touch</a>
+        </div>
+
+        <div class="hero__scroll-hint reveal" aria-hidden="true">
+          <span>Scroll</span>
+          <div class="scroll-line"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ─── About ──────────────────────────────────────────────────── -->
+    <section class="about section" id="about" aria-labelledby="about-heading">
+      <div class="container about__inner">
+        <div class="about__text">
+          <span class="section-label reveal">About</span>
+          <h2 class="section-title reveal" id="about-heading">
+            I care about the<br /><em>craft</em>, not just the output.
+          </h2>
+          <div class="about__body reveal">
+            <p>
+              I'm a designer-developer hybrid based wherever the work is interesting.
+              I've spent the last few years at the intersection of product design and
+              front-end engineering — the place where visual decisions meet real constraints.
+            </p>
+            <p>
+              What drives me is the gap between "it works" and "it feels right." I obsess
+              over the small things: the timing of a transition, the weight of a typeface,
+              the moment a user doesn't have to think.
+            </p>
+            <p>
+              When I'm not building, I'm probably reading about type design, tinkering
+              with generative art, or making coffee I'll forget to drink.
+            </p>
+          </div>
+        </div>
+
+        <aside class="about__sidebar reveal" aria-label="Quick facts">
+          <dl class="about__facts">
+            <div class="fact">
+              <dt>Focus</dt>
+              <dd>Product design &amp; front-end</dd>
+            </div>
+            <div class="fact">
+              <dt>Experience</dt>
+              <dd>5+ years</dd>
+            </div>
+            <div class="fact">
+              <dt>Currently</dt>
+              <dd>Open to freelance &amp; full-time</dd>
+            </div>
+            <div class="fact">
+              <dt>Based</dt>
+              <dd>Remote-first</dd>
+            </div>
+          </dl>
+        </aside>
+      </div>
+    </section>
+
+    <!-- ─── Selected Work ──────────────────────────────────────────── -->
+    <section class="work section" id="work" aria-labelledby="work-heading">
+      <div class="container">
+        <span class="section-label reveal">Selected Work</span>
+        <h2 class="section-title reveal" id="work-heading">
+          Things I've built<br /><em>and shipped.</em>
+        </h2>
+
+        <ol class="work__list" role="list">
+
+          <!-- Project 1 -->
+          <li class="project-card reveal" aria-label="Project: Forma">
+            <div class="project-card__meta">
+              <span class="project-card__number" aria-hidden="true">01</span>
+              <span class="project-card__year">2024</span>
+            </div>
+            <div class="project-card__content">
+              <h3 class="project-card__title">
+                <a href="#" class="project-card__link" aria-label="View Forma project">
+                  Forma
+                  <span class="project-card__arrow" aria-hidden="true">↗</span>
+                </a>
+              </h3>
+              <p class="project-card__desc">
+                A design system and component library built for a SaaS analytics platform.
+                Reduced design-to-dev handoff time by 40% and unified the product's visual
+                language across 6 teams.
+              </p>
+              <ul class="project-card__stack" role="list" aria-label="Tech stack">
+                <li>Figma</li>
+                <li>React</li>
+                <li>TypeScript</li>
+                <li>Storybook</li>
+              </ul>
+            </div>
+            <div class="project-card__outcome">
+              <span class="outcome-label">Outcome</span>
+              <p>40% faster handoff · 6 teams aligned · 200+ components</p>
+            </div>
+          </li>
+
+          <!-- Project 2 -->
+          <li class="project-card reveal" aria-label="Project: Lumen">
+            <div class="project-card__meta">
+              <span class="project-card__number" aria-hidden="true">02</span>
+              <span class="project-card__year">2024</span>
+            </div>
+            <div class="project-card__content">
+              <h3 class="project-card__title">
+                <a href="#" class="project-card__link" aria-label="View Lumen project">
+                  Lumen
+                  <span class="project-card__arrow" aria-hidden="true">↗</span>
+                </a>
+              </h3>
+              <p class="project-card__desc">
+                End-to-end redesign of a fintech onboarding flow. Took the drop-off rate
+                from 62% to 28% by simplifying the step structure and rewriting the
+                microcopy from scratch.
+              </p>
+              <ul class="project-card__stack" role="list" aria-label="Tech stack">
+                <li>Figma</li>
+                <li>Next.js</li>
+                <li>Framer Motion</li>
+                <li>Tailwind</li>
+              </ul>
+            </div>
+            <div class="project-card__outcome">
+              <span class="outcome-label">Outcome</span>
+              <p>Drop-off ↓ 34 pts · Conversion ↑ 2.1× · NPS +22</p>
+            </div>
+          </li>
+
+          <!-- Project 3 -->
+          <li class="project-card reveal" aria-label="Project: Terrain">
+            <div class="project-card__meta">
+              <span class="project-card__number" aria-hidden="true">03</span>
+              <span class="project-card__year">2023</span>
+            </div>
+            <div class="project-card__content">
+              <h3 class="project-card__title">
+                <a href="#" class="project-card__link" aria-label="View Terrain project">
+                  Terrain
+                  <span class="project-card__arrow" aria-hidden="true">↗</span>
+                </a>
+              </h3>
+              <p class="project-card__desc">
+                A personal side project: a generative topographic map tool built in the
+                browser. Users can export high-res SVGs of procedurally generated landscapes.
+                Grew to 4k monthly users organically.
+              </p>
+              <ul class="project-card__stack" role="list" aria-label="Tech stack">
+                <li>Vanilla JS</li>
+                <li>Canvas API</li>
+                <li>SVG</li>
+                <li>Vite</li>
+              </ul>
+            </div>
+            <div class="project-card__outcome">
+              <span class="outcome-label">Outcome</span>
+              <p>4k monthly users · Featured on Hacker News · Open source</p>
+            </div>
+          </li>
+
+        </ol>
+      </div>
+    </section>
+
+    <!-- ─── Skills ─────────────────────────────────────────────────── -->
+    <section class="skills section" id="skills" aria-labelledby="skills-heading">
+      <div class="container">
+        <span class="section-label reveal">Skills &amp; Tools</span>
+        <h2 class="section-title reveal" id="skills-heading">
+          How I work,<br /><em>and with what.</em>
+        </h2>
+
+        <div class="skills__grid">
+
+          <div class="skill-group reveal">
+            <h3 class="skill-group__title">Design</h3>
+            <ul role="list">
+              <li>Product &amp; UX Design</li>
+              <li>Design Systems</li>
+              <li>Interaction Design</li>
+              <li>Prototyping</li>
+              <li>Visual Identity</li>
+            </ul>
+          </div>
+
+          <div class="skill-group reveal">
+            <h3 class="skill-group__title">Engineering</h3>
+            <ul role="list">
+              <li>HTML / CSS / JS</li>
+              <li>React &amp; Next.js</li>
+              <li>TypeScript</li>
+              <li>Node.js</li>
+              <li>REST &amp; GraphQL</li>
+            </ul>
+          </div>
+
+          <div class="skill-group reveal">
+            <h3 class="skill-group__title">Tools</h3>
+            <ul role="list">
+              <li>Figma</li>
+              <li>Storybook</li>
+              <li>Git &amp; GitHub</li>
+              <li>Vercel / Netlify</li>
+              <li>Linear</li>
+            </ul>
+          </div>
+
+          <div class="skill-group reveal">
+            <h3 class="skill-group__title">Process</h3>
+            <ul role="list">
+              <li>User Research</li>
+              <li>Accessibility (WCAG)</li>
+              <li>Design Critique</li>
+              <li>Agile / Scrum</li>
+              <li>Documentation</li>
+            </ul>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ─── Contact ────────────────────────────────────────────────── -->
+    <section class="contact section" id="contact" aria-labelledby="contact-heading">
+      <div class="container contact__inner">
+        <span class="section-label reveal">Contact</span>
+        <h2 class="contact__title reveal" id="contact-heading">
+          Got something<br /><em>worth building?</em>
+        </h2>
+        <p class="contact__sub reveal">
+          I'm selective about what I take on — which means when I say yes,<br class="br-desktop" />
+          I'm fully in. Drop me a line and let's see if it's a fit.
+        </p>
+
+        <a href="mailto:hello@kido.design" class="contact__email reveal" aria-label="Send email to hello@kido.design">
+          hello@kido.design
+        </a>
+
+        <ul class="contact__socials reveal" role="list" aria-label="Social links">
+          <li>
+            <a href="#" rel="noopener noreferrer" aria-label="GitHub profile">
+              GitHub
+            </a>
+          </li>
+          <li>
+            <a href="#" rel="noopener noreferrer" aria-label="Dribbble profile">
+              Dribbble
+            </a>
+          </li>
+          <li>
+            <a href="#" rel="noopener noreferrer" aria-label="LinkedIn profile">
+              LinkedIn
+            </a>
+          </li>
+          <li>
+            <a href="#" rel="noopener noreferrer" aria-label="Twitter / X profile">
+              Twitter
+            </a>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ─── Footer ─────────────────────────────────────────────────── -->
+  <footer class="site-footer" role="contentinfo">
+    <div class="container footer__inner">
+      <span class="footer__logo">Kido.</span>
+      <p class="footer__copy">
+        Designed &amp; built by Kido &mdash; <span id="footer-year"></span>
+      </p>
+      <a href="#hero" class="footer__back" aria-label="Back to top">Back to top ↑</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
