@@ -6,26 +6,32 @@
   <meta name="description" content="Kido — Designer & Developer crafting thoughtful digital experiences." />
   <title>Kido — Designer & Developer</title>
 
-  <!-- Google Fonts: Inter + Playfair Display -->
+  <!-- Fonts: DM Sans (body) + Fraunces (display) -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,700;1,400&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;1,9..40,300&family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,700;1,9..144,300;1,9..144,500&display=swap" rel="stylesheet" />
 
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
 
-  <!-- ─── Navigation ─────────────────────────────────────────────── -->
+  <!-- ─── Noise overlay ──────────────────────────────────────── -->
+  <div class="noise" aria-hidden="true"></div>
+
+  <!-- ─── Navigation ─────────────────────────────────────────── -->
   <header class="site-header" role="banner">
     <nav class="nav container" aria-label="Primary navigation">
-      <a href="#" class="nav__logo" aria-label="Kido — home">Kido.</a>
+      <a href="#" class="nav__logo" aria-label="Kido — home">
+        <span class="nav__logo-k">K</span>ido
+      </a>
       <button class="nav__toggle" aria-label="Toggle menu" aria-expanded="false" aria-controls="nav-links">
-        <span></span><span></span>
+        <span class="toggle-bar"></span>
+        <span class="toggle-bar"></span>
       </button>
       <ul class="nav__links" id="nav-links" role="list">
-        <li><a href="#about">About</a></li>
-        <li><a href="#work">Work</a></li>
-        <li><a href="#skills">Skills</a></li>
+        <li><a href="#about" data-text="About">About</a></li>
+        <li><a href="#work" data-text="Work">Work</a></li>
+        <li><a href="#skills" data-text="Skills">Skills</a></li>
         <li><a href="#contact" class="nav__cta">Let's talk</a></li>
       </ul>
     </nav>
@@ -33,37 +39,83 @@
 
   <main>
 
-    <!-- ─── Hero ───────────────────────────────────────────────────── -->
+    <!-- ─── Hero ────────────────────────────────────────────────── -->
     <section class="hero" id="hero" aria-labelledby="hero-heading">
+      <!-- Parallax background layer -->
+      <div class="hero__bg" aria-hidden="true">
+        <div class="hero__bg-grid"></div>
+        <div class="hero__bg-glow"></div>
+      </div>
+
       <div class="container hero__inner">
-        <div class="hero__eyebrow reveal">
-          <span class="dot" aria-hidden="true"></span>
-          Available for new projects
+        <div class="hero__left">
+          <div class="hero__eyebrow" aria-live="polite">
+            <span class="dot" aria-hidden="true"></span>
+            <span>Available for new projects</span>
+          </div>
+
+          <h1 class="hero__name" id="hero-heading">
+            <span class="hero__name-pre">Hi, I'm</span>
+            <span class="hero__name-main">
+              <span class="char-wrap" aria-hidden="true">
+                <span class="char">K</span><span class="char">i</span><span class="char">d</span><span class="char">o</span><span class="char char--dot">.</span>
+              </span>
+              <span class="sr-only">Kido.</span>
+            </span>
+          </h1>
+
+          <p class="hero__tagline">
+            I design and build digital products that feel
+            as good as they look — from first sketch to shipped code.
+          </p>
+
+          <div class="hero__actions">
+            <a href="#work" class="btn btn--primary magnetic" data-magnetic>
+              <span>See my work</span>
+            </a>
+            <a href="#contact" class="btn btn--ghost magnetic" data-magnetic>
+              <span>Get in touch</span>
+            </a>
+          </div>
         </div>
 
-        <h1 class="hero__name reveal" id="hero-heading">
-          <span class="hero__name-line">Hi, I'm</span>
-          <em class="hero__name-accent">Kido.</em>
-        </h1>
-
-        <p class="hero__tagline reveal">
-          I design and build digital products that feel<br class="br-desktop" />
-          as good as they look — from first sketch to shipped code.
-        </p>
-
-        <div class="hero__actions reveal">
-          <a href="#work" class="btn btn--primary">See my work</a>
-          <a href="#contact" class="btn btn--ghost">Get in touch</a>
+        <div class="hero__right" aria-hidden="true">
+          <div class="hero__marquee-wrap">
+            <div class="hero__marquee">
+              <span>Design</span><span class="sep">·</span>
+              <span>Engineering</span><span class="sep">·</span>
+              <span>Craft</span><span class="sep">·</span>
+              <span>Systems</span><span class="sep">·</span>
+              <span>Design</span><span class="sep">·</span>
+              <span>Engineering</span><span class="sep">·</span>
+              <span>Craft</span><span class="sep">·</span>
+              <span>Systems</span><span class="sep">·</span>
+            </div>
+          </div>
+          <div class="hero__stat-stack">
+            <div class="hero__stat">
+              <span class="hero__stat-num" data-count="5">0</span><span class="hero__stat-unit">+</span>
+              <span class="hero__stat-label">Years of experience</span>
+            </div>
+            <div class="hero__stat">
+              <span class="hero__stat-num" data-count="30">0</span><span class="hero__stat-unit">+</span>
+              <span class="hero__stat-label">Projects shipped</span>
+            </div>
+            <div class="hero__stat">
+              <span class="hero__stat-num" data-count="12">0</span><span class="hero__stat-unit">k</span>
+              <span class="hero__stat-label">Monthly users reached</span>
+            </div>
+          </div>
         </div>
+      </div>
 
-        <div class="hero__scroll-hint reveal" aria-hidden="true">
-          <span>Scroll</span>
-          <div class="scroll-line"></div>
-        </div>
+      <div class="hero__scroll-hint" aria-hidden="true">
+        <div class="scroll-track"><div class="scroll-thumb"></div></div>
+        <span>Scroll</span>
       </div>
     </section>
 
-    <!-- ─── About ──────────────────────────────────────────────────── -->
+    <!-- ─── About ───────────────────────────────────────────────── -->
     <section class="about section" id="about" aria-labelledby="about-heading">
       <div class="container about__inner">
         <div class="about__text">
@@ -71,18 +123,18 @@
           <h2 class="section-title reveal" id="about-heading">
             I care about the<br /><em>craft</em>, not just the output.
           </h2>
-          <div class="about__body reveal">
-            <p>
+          <div class="about__body">
+            <p class="reveal">
               I'm a designer-developer hybrid based wherever the work is interesting.
               I've spent the last few years at the intersection of product design and
               front-end engineering — the place where visual decisions meet real constraints.
             </p>
-            <p>
+            <p class="reveal">
               What drives me is the gap between "it works" and "it feels right." I obsess
               over the small things: the timing of a transition, the weight of a typeface,
               the moment a user doesn't have to think.
             </p>
-            <p>
+            <p class="reveal">
               When I'm not building, I'm probably reading about type design, tinkering
               with generative art, or making coffee I'll forget to drink.
             </p>
@@ -112,106 +164,126 @@
       </div>
     </section>
 
-    <!-- ─── Selected Work ──────────────────────────────────────────── -->
+    <!-- ─── Selected Work ───────────────────────────────────────── -->
     <section class="work section" id="work" aria-labelledby="work-heading">
       <div class="container">
-        <span class="section-label reveal">Selected Work</span>
-        <h2 class="section-title reveal" id="work-heading">
-          Things I've built<br /><em>and shipped.</em>
-        </h2>
+        <div class="work__header">
+          <span class="section-label reveal">Selected Work</span>
+          <h2 class="section-title reveal" id="work-heading">
+            Things I've built<br /><em>and shipped.</em>
+          </h2>
+        </div>
 
         <ol class="work__list" role="list">
 
-          <!-- Project 1 -->
           <li class="project-card reveal" aria-label="Project: Forma">
-            <div class="project-card__meta">
-              <span class="project-card__number" aria-hidden="true">01</span>
-              <span class="project-card__year">2024</span>
-            </div>
-            <div class="project-card__content">
-              <h3 class="project-card__title">
-                <a href="#" class="project-card__link" aria-label="View Forma project">
-                  Forma
-                  <span class="project-card__arrow" aria-hidden="true">↗</span>
-                </a>
-              </h3>
+            <div class="project-card__index" aria-hidden="true">01</div>
+            <div class="project-card__body">
+              <div class="project-card__top">
+                <div>
+                  <h3 class="project-card__title">
+                    <a href="#" class="project-card__link" aria-label="View Forma project">
+                      Forma
+                      <svg class="project-card__arrow" width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                        <path d="M3 13L13 3M13 3H6M13 3V10" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                      </svg>
+                    </a>
+                  </h3>
+                  <span class="project-card__year">2024</span>
+                </div>
+                <ul class="project-card__stack" role="list" aria-label="Tech stack">
+                  <li>Figma</li><li>React</li><li>TypeScript</li><li>Storybook</li>
+                </ul>
+              </div>
               <p class="project-card__desc">
                 A design system and component library built for a SaaS analytics platform.
                 Reduced design-to-dev handoff time by 40% and unified the product's visual
                 language across 6 teams.
               </p>
-              <ul class="project-card__stack" role="list" aria-label="Tech stack">
-                <li>Figma</li>
-                <li>React</li>
-                <li>TypeScript</li>
-                <li>Storybook</li>
-              </ul>
+              <div class="project-card__outcome">
+                <span>40% faster handoff</span>
+                <span class="outcome-sep" aria-hidden="true">·</span>
+                <span>6 teams aligned</span>
+                <span class="outcome-sep" aria-hidden="true">·</span>
+                <span>200+ components</span>
+              </div>
             </div>
-            <div class="project-card__outcome">
-              <span class="outcome-label">Outcome</span>
-              <p>40% faster handoff · 6 teams aligned · 200+ components</p>
+            <div class="project-card__visual" aria-hidden="true">
+              <div class="project-card__thumb project-card__thumb--1"></div>
             </div>
           </li>
 
-          <!-- Project 2 -->
           <li class="project-card reveal" aria-label="Project: Lumen">
-            <div class="project-card__meta">
-              <span class="project-card__number" aria-hidden="true">02</span>
-              <span class="project-card__year">2024</span>
-            </div>
-            <div class="project-card__content">
-              <h3 class="project-card__title">
-                <a href="#" class="project-card__link" aria-label="View Lumen project">
-                  Lumen
-                  <span class="project-card__arrow" aria-hidden="true">↗</span>
-                </a>
-              </h3>
+            <div class="project-card__index" aria-hidden="true">02</div>
+            <div class="project-card__body">
+              <div class="project-card__top">
+                <div>
+                  <h3 class="project-card__title">
+                    <a href="#" class="project-card__link" aria-label="View Lumen project">
+                      Lumen
+                      <svg class="project-card__arrow" width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                        <path d="M3 13L13 3M13 3H6M13 3V10" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                      </svg>
+                    </a>
+                  </h3>
+                  <span class="project-card__year">2024</span>
+                </div>
+                <ul class="project-card__stack" role="list" aria-label="Tech stack">
+                  <li>Figma</li><li>Next.js</li><li>Framer Motion</li><li>Tailwind</li>
+                </ul>
+              </div>
               <p class="project-card__desc">
                 End-to-end redesign of a fintech onboarding flow. Took the drop-off rate
                 from 62% to 28% by simplifying the step structure and rewriting the
                 microcopy from scratch.
               </p>
-              <ul class="project-card__stack" role="list" aria-label="Tech stack">
-                <li>Figma</li>
-                <li>Next.js</li>
-                <li>Framer Motion</li>
-                <li>Tailwind</li>
-              </ul>
+              <div class="project-card__outcome">
+                <span>Drop-off ↓ 34 pts</span>
+                <span class="outcome-sep" aria-hidden="true">·</span>
+                <span>Conversion ↑ 2.1×</span>
+                <span class="outcome-sep" aria-hidden="true">·</span>
+                <span>NPS +22</span>
+              </div>
             </div>
-            <div class="project-card__outcome">
-              <span class="outcome-label">Outcome</span>
-              <p>Drop-off ↓ 34 pts · Conversion ↑ 2.1× · NPS +22</p>
+            <div class="project-card__visual" aria-hidden="true">
+              <div class="project-card__thumb project-card__thumb--2"></div>
             </div>
           </li>
 
-          <!-- Project 3 -->
           <li class="project-card reveal" aria-label="Project: Terrain">
-            <div class="project-card__meta">
-              <span class="project-card__number" aria-hidden="true">03</span>
-              <span class="project-card__year">2023</span>
-            </div>
-            <div class="project-card__content">
-              <h3 class="project-card__title">
-                <a href="#" class="project-card__link" aria-label="View Terrain project">
-                  Terrain
-                  <span class="project-card__arrow" aria-hidden="true">↗</span>
-                </a>
-              </h3>
+            <div class="project-card__index" aria-hidden="true">03</div>
+            <div class="project-card__body">
+              <div class="project-card__top">
+                <div>
+                  <h3 class="project-card__title">
+                    <a href="#" class="project-card__link" aria-label="View Terrain project">
+                      Terrain
+                      <svg class="project-card__arrow" width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                        <path d="M3 13L13 3M13 3H6M13 3V10" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                      </svg>
+                    </a>
+                  </h3>
+                  <span class="project-card__year">2023</span>
+                </div>
+                <ul class="project-card__stack" role="list" aria-label="Tech stack">
+                  <li>Vanilla JS</li><li>Canvas API</li><li>SVG</li><li>Vite</li>
+                </ul>
+              </div>
               <p class="project-card__desc">
                 A personal side project: a generative topographic map tool built in the
                 browser. Users can export high-res SVGs of procedurally generated landscapes.
                 Grew to 4k monthly users organically.
               </p>
-              <ul class="project-card__stack" role="list" aria-label="Tech stack">
-                <li>Vanilla JS</li>
-                <li>Canvas API</li>
-                <li>SVG</li>
-                <li>Vite</li>
-              </ul>
+              <div class="project-card__outcome">
+                <span>4k monthly users</span>
+                <span class="outcome-sep" aria-hidden="true">·</span>
+                <span>Featured on HN</span>
+                <span class="outcome-sep" aria-hidden="true">·</span>
+                <span>Open source</span>
+              </div>
             </div>
-            <div class="project-card__outcome">
-              <span class="outcome-label">Outcome</span>
-              <p>4k monthly users · Featured on Hacker News · Open source</p>
+            <div class="project-card__visual" aria-hidden="true">
+              <div class="project-card__thumb project-card__thumb--3"></div>
             </div>
           </li>
 
@@ -219,7 +291,7 @@
       </div>
     </section>
 
-    <!-- ─── Skills ─────────────────────────────────────────────────── -->
+    <!-- ─── Skills ──────────────────────────────────────────────── -->
     <section class="skills section" id="skills" aria-labelledby="skills-heading">
       <div class="container">
         <span class="section-label reveal">Skills &amp; Tools</span>
@@ -228,7 +300,6 @@
         </h2>
 
         <div class="skills__grid">
-
           <div class="skill-group reveal">
             <h3 class="skill-group__title">Design</h3>
             <ul role="list">
@@ -239,7 +310,6 @@
               <li>Visual Identity</li>
             </ul>
           </div>
-
           <div class="skill-group reveal">
             <h3 class="skill-group__title">Engineering</h3>
             <ul role="list">
@@ -250,7 +320,6 @@
               <li>REST &amp; GraphQL</li>
             </ul>
           </div>
-
           <div class="skill-group reveal">
             <h3 class="skill-group__title">Tools</h3>
             <ul role="list">
@@ -261,7 +330,6 @@
               <li>Linear</li>
             </ul>
           </div>
-
           <div class="skill-group reveal">
             <h3 class="skill-group__title">Process</h3>
             <ul role="list">
@@ -272,62 +340,50 @@
               <li>Documentation</li>
             </ul>
           </div>
-
         </div>
       </div>
     </section>
 
-    <!-- ─── Contact ────────────────────────────────────────────────── -->
+    <!-- ─── Contact ─────────────────────────────────────────────── -->
     <section class="contact section" id="contact" aria-labelledby="contact-heading">
+      <!-- Cursor spotlight tracked by JS -->
+      <div class="contact__spotlight" aria-hidden="true"></div>
       <div class="container contact__inner">
         <span class="section-label reveal">Contact</span>
         <h2 class="contact__title reveal" id="contact-heading">
           Got something<br /><em>worth building?</em>
         </h2>
         <p class="contact__sub reveal">
-          I'm selective about what I take on — which means when I say yes,<br class="br-desktop" />
+          I'm selective about what I take on — which means when I say yes,
           I'm fully in. Drop me a line and let's see if it's a fit.
         </p>
 
-        <a href="mailto:hello@kido.design" class="contact__email reveal" aria-label="Send email to hello@kido.design">
+        <a href="mailto:hello@kido.design" class="contact__email reveal magnetic" data-magnetic aria-label="Send email to hello@kido.design">
           hello@kido.design
         </a>
 
         <ul class="contact__socials reveal" role="list" aria-label="Social links">
-          <li>
-            <a href="#" rel="noopener noreferrer" aria-label="GitHub profile">
-              GitHub
-            </a>
-          </li>
-          <li>
-            <a href="#" rel="noopener noreferrer" aria-label="Dribbble profile">
-              Dribbble
-            </a>
-          </li>
-          <li>
-            <a href="#" rel="noopener noreferrer" aria-label="LinkedIn profile">
-              LinkedIn
-            </a>
-          </li>
-          <li>
-            <a href="#" rel="noopener noreferrer" aria-label="Twitter / X profile">
-              Twitter
-            </a>
-          </li>
+          <li><a href="#" rel="noopener noreferrer" aria-label="GitHub profile">GitHub</a></li>
+          <li><a href="#" rel="noopener noreferrer" aria-label="Dribbble profile">Dribbble</a></li>
+          <li><a href="#" rel="noopener noreferrer" aria-label="LinkedIn profile">LinkedIn</a></li>
+          <li><a href="#" rel="noopener noreferrer" aria-label="Twitter / X profile">Twitter</a></li>
         </ul>
       </div>
     </section>
 
   </main>
 
-  <!-- ─── Footer ─────────────────────────────────────────────────── -->
+  <!-- ─── Footer ──────────────────────────────────────────────── -->
   <footer class="site-footer" role="contentinfo">
     <div class="container footer__inner">
       <span class="footer__logo">Kido.</span>
-      <p class="footer__copy">
-        Designed &amp; built by Kido &mdash; <span id="footer-year"></span>
-      </p>
-      <a href="#hero" class="footer__back" aria-label="Back to top">Back to top ↑</a>
+      <p class="footer__copy">Designed &amp; built by Kido &mdash; <span id="footer-year"></span></p>
+      <a href="#hero" class="footer__back" aria-label="Back to top">
+        <span>Back to top</span>
+        <svg width="14" height="14" viewBox="0 0 14 14" fill="none" aria-hidden="true">
+          <path d="M7 11V3M3 7l4-4 4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+      </a>
     </div>
   </footer>
 
